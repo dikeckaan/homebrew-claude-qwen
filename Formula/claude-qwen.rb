@@ -1,8 +1,8 @@
 class ClaudeQwen < Formula
-  desc "Run Claude Code against a local GGUF model (Qwen3.8-27B) via llama.cpp"
+  desc "Run Claude Code on local GGUF models, EVREN or any Anthropic-compatible API"
   homepage "https://github.com/dikeckaan/claude-qwen"
-  url "https://github.com/dikeckaan/claude-qwen/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "c54d60a723e99ae0fab8fde3fb570725b14dbf6538ac0c5171ec2ab06d112c97"
+  url "https://github.com/dikeckaan/claude-qwen/archive/refs/tags/v0.4.0.tar.gz"
+  sha256 "370c06557e601e1764c018a7f63fc5afd64b564009aff18b551204c5d2ebeae0"
   license "MIT"
 
   depends_on arch: :arm64
