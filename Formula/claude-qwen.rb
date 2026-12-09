@@ -1,8 +1,8 @@
 class ClaudeQwen < Formula
   desc "Run Claude Code on local GGUF models, EVREN or any Anthropic-compatible API"
   homepage "https://github.com/dikeckaan/claude-qwen"
-  url "https://github.com/dikeckaan/claude-qwen/archive/refs/tags/v0.4.1.tar.gz"
-  sha256 "ac33adda264fe63ea5e393fb5fb38575850be9cd20044d9536e69bb3c3458ae9"
+  url "https://github.com/dikeckaan/claude-qwen/archive/refs/tags/v0.4.2.tar.gz"
+  sha256 "b0d21ac6750a5b215e8437eac46edc008680a5884a7877a853d3f4f18c611bb0"
   license "MIT"
 
   depends_on arch: :arm64
